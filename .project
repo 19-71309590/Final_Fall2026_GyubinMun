@@ -1,0 +1,7 @@
+<projectDescription>
+ <name>Final_Fall2026_GyubinMun</name>
+ <comment>Vehicle Service Booking System</comment>
+ <projects/>
+ <buildSpec><buildCommand><name>org.eclipse.jdt.core.javabuilder</name><arguments/></buildCommand></buildSpec>
+ <natures><nature>org.eclipse.jdt.core.javanature</nature></natures>
+</projectDescription>
